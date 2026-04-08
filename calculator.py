@@ -8,4 +8,7 @@ One function per operation, in order.
 def add(a, b): 
     pass
 
+def foo():
+    print('hi github')
+
 
